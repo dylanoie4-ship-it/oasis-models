@@ -1,0 +1,201 @@
+{
+ "model": "OASIS-Image-1",
+ "version": 1,
+ "base": "https://raw.githubusercontent.com/dylanoie4-ship-it/oasis-models/main/oasis-image-1",
+ "files": {
+  "text_encoder": {
+   "bytes": 246377883,
+   "sha256": "651d93110f2f9f47871885a5e6531ad6e095497dd7dec9b265cb4f103895ddad",
+   "chunks": [
+    {
+     "path": "text_encoder.onnx.000",
+     "bytes": 99614720
+    },
+    {
+     "path": "text_encoder.onnx.001",
+     "bytes": 99614720
+    },
+    {
+     "path": "text_encoder.onnx.002",
+     "bytes": 47148443
+    }
+   ]
+  },
+  "unet": {
+   "bytes": 1719541780,
+   "sha256": "604cdd09bb97c8700f75461e8be8760e739705ffabc943e6bf8519e7185f627d",
+   "chunks": [
+    {
+     "path": "unet.onnx.000",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.001",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.002",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.003",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.004",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.005",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.006",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.007",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.008",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.009",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.010",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.011",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.012",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.013",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.014",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.015",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.016",
+     "bytes": 99614720
+    },
+    {
+     "path": "unet.onnx.017",
+     "bytes": 26091540
+    }
+   ]
+  },
+  "vae_decoder": {
+   "bytes": 99067930,
+   "sha256": "e5935408385b9a7cf9993abe683dfee3b161c42a01e7c374ac007dbe60694b19",
+   "chunks": [
+    {
+     "path": "vae_decoder.onnx.000",
+     "bytes": 99067930
+    }
+   ]
+  },
+  "vae_encoder": {
+   "bytes": 68394077,
+   "sha256": "77368897e2dcce2fff9596453a1fd4aac82fae14bfb4c56a5c84819048a33376",
+   "chunks": [
+    {
+     "path": "vae_encoder.onnx.000",
+     "bytes": 68394077
+    }
+   ]
+  },
+  "inpaint_unet": {
+   "bytes": 1719570580,
+   "sha256": "6dc38cf44bdbd13f06c97cd6ba68f4f340425adfbfec3547ca25f88ffdacaafe",
+   "chunks": [
+    {
+     "path": "inpaint_unet.onnx.000",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.001",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.002",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.003",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.004",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.005",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.006",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.007",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.008",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.009",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.010",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.011",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.012",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.013",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.014",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.015",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.016",
+     "bytes": 99614720
+    },
+    {
+     "path": "inpaint_unet.onnx.017",
+     "bytes": 26120340
+    }
+   ]
+  }
+ }
+}
