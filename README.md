@@ -28,7 +28,7 @@ inputs and outputs, made for onnxruntime-web on WebGPU.
 - **VAE:** [stabilityai/sd-vae-ft-mse](https://huggingface.co/stabilityai/sd-vae-ft-mse) (MIT).
 - **Speed-up:** [latent-consistency/lcm-lora-sdv1-5](https://huggingface.co/latent-consistency/lcm-lora-sdv1-5)
   (CreativeML Open RAIL++-M), merged in so a picture takes 4 steps.
-- **OASIS fine-tune:** a LoRA (rank 16 on the UNet attention layers) trained on a CPU on about 1,570
+- **OASIS fine-tune:** a LoRA (rank 16 on the UNet attention layers, 400 steps, merged at 0.55) trained on a CPU on about 1,570
   public-domain and CC0 photos from [PD12M](https://huggingface.co/datasets/Spawning/PD12M) (Spawning,
   CDLA-Permissive-2.0 metadata; the images are CC0 or Public Domain Mark), merged into the weights. Its
   captions start with "OASIS photo,". No AI-generated images and no copyrighted images were used for training.
