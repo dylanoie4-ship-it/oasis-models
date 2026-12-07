@@ -20,6 +20,23 @@ OASIS's own photo model, used by OASIS Images on computers whose browser support
 chunks in order to rebuild it. Every file is ONNX (opset 17), with float16 weights and float32
 inputs and outputs, made for onnxruntime-web on WebGPU.
 
+## OASIS-Image-1, phone build (`oasis-image-1-phone/`)
+
+The **same model** (the same merged UNet, text encoder and 4-step sampler) packed for phones and tablets
+(Safari on iOS 26+, Chrome on recent Android, with WebGPU and 16-bit shaders). Total ~813 MB in 20 self-contained
+ONNX pieces (opset 21), each under 100 MB, so a phone can load and free them one at a time:
+
+| Part | Files | Size |
+| --- | --- | --- |
+| Text encoder, 8-bit weights (per-channel), 2 pieces | `text_00.onnx`, `text_01.onnx` | ~162 MB |
+| UNet: 4-bit weights for the 61 big convolutions (groups of 32, per-group min/max with the best clipping), 8-bit for everything else, unpacked on the GPU one layer at a time; self-attention in 512-query chunks; 16 pieces | `unet_00.onnx` ... `unet_15.onnx` | ~646 MB |
+| [TAESD](https://huggingface.co/madebyollin/taesd) tiny autoencoder by Ollin Boer Bohan (MIT), instead of the full VAE | `taesd_decoder.onnx`, `taesd_encoder.onnx` | ~5 MB |
+
+`manifest.json` lists each piece with its size, SHA-256 and the tensors it takes and gives to the next piece.
+Side by side with the computer build (same prompts and seeds), the pictures are as photoreal; layout and small details can
+differ a little because of the 4-bit weights. Magic edit on phones uses this UNet with blended latents (no separate
+inpainting model). The license and use restrictions below apply to this build too (TAESD: `LICENSE-TAESD-MIT.txt`).
+
 ### How it was made
 
 - **Base:** [Realistic Vision V5.1](https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE) (SG161222),
