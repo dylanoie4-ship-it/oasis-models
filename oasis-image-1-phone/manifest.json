@@ -373,5 +373,379 @@
    }
   ]
  },
- "bytes": 813264229
+ "bytes": 813264229,
+ "f32": {
+  "base": "f32",
+  "stages": {
+   "text": [
+    {
+     "path": "text_00.onnx",
+     "bytes": 83314932,
+     "sha256": "eef6e5e4f3b71871abc2c00a261158700cf4d04e7ddbe813bd697d961fb3da30",
+     "inputs": [
+      "input_ids"
+     ],
+     "outputs": [
+      "/m/encoder/layers.0/Add_1_output_0"
+     ]
+    },
+    {
+     "path": "text_01.onnx",
+     "bytes": 79060989,
+     "sha256": "196a301366882e48ecd42ed2ae4a435f11ae0e3717bd269641fc9b4c54456cd0",
+     "inputs": [
+      "/m/encoder/layers.0/Add_1_output_0"
+     ],
+     "outputs": [
+      "last_hidden_state"
+     ]
+    }
+   ],
+   "unet": [
+    {
+     "path": "unet_00.onnx",
+     "bytes": 40665931,
+     "sha256": "f9df2268d963e509ef56e1d95410bb3c14928747ea43670f9a4705dce79798a9",
+     "inputs": [
+      "sample",
+      "timestep",
+      "encoder_hidden_states"
+     ],
+     "outputs": [
+      "/m/conv_in/Conv_output_0",
+      "/m/mid_block/resnets.1/Unsqueeze_1_output_0",
+      "/m/mid_block/resnets.0/Unsqueeze_1_output_0",
+      "/m/down_blocks.3/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.3/resnets.0/Unsqueeze_1_output_0",
+      "/m/down_blocks.2/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.1/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.0/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.0/resnets.0/Add_1_output_0",
+      "/m/down_blocks.1/resnets.0/Unsqueeze_1_output_0",
+      "/m/down_blocks.2/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.0/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.0/resnets.1/Unsqueeze_1_output_0",
+      "/m/up_blocks.0/resnets.2/Unsqueeze_1_output_0",
+      "/m/up_blocks.1/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.1/resnets.1/Unsqueeze_1_output_0",
+      "/m/up_blocks.1/resnets.2/Unsqueeze_1_output_0",
+      "/m/up_blocks.2/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.2/resnets.1/Unsqueeze_1_output_0",
+      "/m/up_blocks.2/resnets.2/Unsqueeze_1_output_0",
+      "/m/up_blocks.3/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.3/resnets.1/Unsqueeze_1_output_0",
+      "/m/up_blocks.3/resnets.2/Unsqueeze_1_output_0",
+      "graph_input_cast_2",
+      "/m/up_blocks.3/attentions.2/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.3/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.3/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.2/attentions.2/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.2/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.2/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.1/attentions.2/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.1/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/up_blocks.1/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.2/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.1/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.1/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.0/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.0/attentions.0/transformer_blocks.0/Add_1_output_0"
+     ]
+    },
+    {
+     "path": "unet_01.onnx",
+     "bytes": 54361433,
+     "sha256": "52d5e24a56ba647cb723c821bde5f908840d51a750fd925253c7dd79ab1d007f",
+     "inputs": [
+      "/m/down_blocks.0/attentions.0/transformer_blocks.0/Add_1_output_0",
+      "/m/down_blocks.0/resnets.0/Add_1_output_0",
+      "/m/down_blocks.0/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.0/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2",
+      "/m/down_blocks.1/resnets.0/Unsqueeze_1_output_0",
+      "/m/down_blocks.1/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.1/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.1/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.2/resnets.0/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/down_blocks.0/attentions.0/Add_output_0",
+      "/m/down_blocks.0/attentions.1/Add_output_0",
+      "/m/down_blocks.0/downsamplers.0/conv/Conv_output_0",
+      "/m/down_blocks.1/attentions.0/Add_output_0",
+      "/m/down_blocks.1/attentions.1/Add_output_0",
+      "/m/down_blocks.1/downsamplers.0/conv/Conv_output_0",
+      "/m/down_blocks.2/resnets.0/Add_1_output_0"
+     ]
+    },
+    {
+     "path": "unet_02.onnx",
+     "bytes": 31934279,
+     "sha256": "9e6996b0caafade2ed5349288ede849a7b59f8f19bd481f1d384fd2a31c6e4d1",
+     "inputs": [
+      "/m/down_blocks.2/resnets.0/Add_1_output_0",
+      "/m/down_blocks.2/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2"
+     ],
+     "outputs": [
+      "/m/down_blocks.2/attentions.0/transformer_blocks.0/Add_2_output_0"
+     ]
+    },
+    {
+     "path": "unet_03.onnx",
+     "bytes": 48765833,
+     "sha256": "fb7a406cb24fd6963c4951ed51764cdbf893250f0ef5c5ac642e7a1cce5d5987",
+     "inputs": [
+      "/m/down_blocks.2/attentions.0/transformer_blocks.0/Add_2_output_0",
+      "/m/down_blocks.2/resnets.0/Add_1_output_0",
+      "/m/down_blocks.2/resnets.1/Unsqueeze_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2"
+     ],
+     "outputs": [
+      "/m/down_blocks.2/attentions.0/Add_output_0",
+      "/m/down_blocks.2/resnets.1/Add_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/Add_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/ff/net.0/proj/Add_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/ff/net.0/Slice_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/ff/net.0/Add_1_output_0"
+     ]
+    },
+    {
+     "path": "unet_04.onnx",
+     "bytes": 52116872,
+     "sha256": "1e1a9fb44af51c98064c060f318e1856148123a5b6f2599c1e66b8bcf3557509",
+     "inputs": [
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/ff/net.0/Slice_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/ff/net.0/Add_1_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/ff/net.0/proj/Add_output_0",
+      "/m/down_blocks.2/attentions.1/transformer_blocks.0/Add_1_output_0",
+      "/m/down_blocks.2/resnets.1/Add_1_output_0",
+      "/m/down_blocks.3/resnets.0/Unsqueeze_1_output_0",
+      "/m/down_blocks.3/resnets.1/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/down_blocks.2/attentions.1/Add_output_0",
+      "/m/down_blocks.2/downsamplers.0/conv/Conv_output_0",
+      "/m/down_blocks.3/resnets.0/Add_1_output_0",
+      "/m/down_blocks.3/resnets.1/Add_output_0"
+     ]
+    },
+    {
+     "path": "unet_05.onnx",
+     "bytes": 37793900,
+     "sha256": "4801a754f0786cc3bab67880d2b06b974aeeca29a1676ad2d34f53e77495c005",
+     "inputs": [
+      "/m/down_blocks.3/resnets.1/Add_output_0",
+      "/m/down_blocks.3/resnets.0/Add_1_output_0",
+      "/m/mid_block/resnets.0/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/down_blocks.3/resnets.1/Add_1_output_0",
+      "/m/mid_block/resnets.0/Add_1_output_0",
+      "/m/mid_block/attentions.0/Reshape_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/norm1/LayerNormalization_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/attn1/Mul_1_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/attn1/Mul_output_0"
+     ]
+    },
+    {
+     "path": "unet_06.onnx",
+     "bytes": 50778645,
+     "sha256": "d18c0b7845d3cb8f31fc8e6c56ee4ccbceb3ce87f25b7c23fa3eb22ce5b1150a",
+     "inputs": [
+      "/m/mid_block/attentions.0/transformer_blocks.0/attn1/Mul_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/attn1/Mul_1_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/norm1/LayerNormalization_output_0",
+      "/m/mid_block/attentions.0/Reshape_output_0",
+      "/m/mid_block/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2",
+      "/m/mid_block/resnets.0/Add_1_output_0",
+      "/m/mid_block/resnets.1/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/mid_block/resnets.1/Add_1_output_0"
+     ]
+    },
+    {
+     "path": "unet_07.onnx",
+     "bytes": 60313316,
+     "sha256": "8352670faa0d540c7ea4918af5aaa18a0f4c50f7b45033ede1a2ab10c784f6d4",
+     "inputs": [
+      "/m/mid_block/resnets.1/Add_1_output_0",
+      "/m/down_blocks.3/resnets.1/Add_1_output_0",
+      "/m/up_blocks.0/resnets.0/Unsqueeze_1_output_0",
+      "/m/down_blocks.3/resnets.0/Add_1_output_0",
+      "/m/up_blocks.0/resnets.1/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/up_blocks.0/resnets.1/conv_shortcut/Conv_output_0",
+      "/m/up_blocks.0/resnets.1/Add_output_0"
+     ]
+    },
+    {
+     "path": "unet_08.onnx",
+     "bytes": 35696973,
+     "sha256": "21f09f5ab90123b59adf1e38f6a43df4e581927b044e65183822fc05c3c290c0",
+     "inputs": [
+      "/m/up_blocks.0/resnets.1/Add_output_0",
+      "/m/up_blocks.0/resnets.1/conv_shortcut/Conv_output_0",
+      "/m/down_blocks.2/downsamplers.0/conv/Conv_output_0",
+      "/m/up_blocks.0/resnets.2/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/up_blocks.0/resnets.2/conv_shortcut/Conv_output_0",
+      "/m/up_blocks.0/resnets.2/Add_output_0"
+     ]
+    },
+    {
+     "path": "unet_09.onnx",
+     "bytes": 46765220,
+     "sha256": "848804c22876b54ff606a10ab60eacf5e77c1d499208f4e2b15afa5dfbef359d",
+     "inputs": [
+      "/m/up_blocks.0/resnets.2/Add_output_0",
+      "/m/up_blocks.0/resnets.2/conv_shortcut/Conv_output_0",
+      "/m/down_blocks.2/attentions.1/Add_output_0",
+      "/m/up_blocks.1/resnets.0/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/up_blocks.1/resnets.0/conv_shortcut/Conv_output_0",
+      "/m/up_blocks.1/resnets.0/Add_output_0"
+     ]
+    },
+    {
+     "path": "unet_10.onnx",
+     "bytes": 43013981,
+     "sha256": "bae66a3db05f2ee7075373f8e353a00fb3b14d21cff50cef20dff51725cada60",
+     "inputs": [
+      "/m/up_blocks.1/resnets.0/Add_output_0",
+      "/m/up_blocks.1/resnets.0/conv_shortcut/Conv_output_0",
+      "/m/up_blocks.1/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2"
+     ],
+     "outputs": [
+      "/m/up_blocks.1/resnets.0/Add_1_output_0",
+      "/m/up_blocks.1/attentions.0/transformer_blocks.0/Add_2_output_0"
+     ]
+    },
+    {
+     "path": "unet_11.onnx",
+     "bytes": 44787212,
+     "sha256": "0a9b1a5e2da73c3904edf5d09a37fbbc9916fa13446b11e8951e5244806e9a8a",
+     "inputs": [
+      "/m/up_blocks.1/attentions.0/transformer_blocks.0/Add_2_output_0",
+      "/m/up_blocks.1/resnets.0/Add_1_output_0",
+      "/m/down_blocks.2/attentions.0/Add_output_0",
+      "/m/up_blocks.1/resnets.1/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/up_blocks.1/resnets.1/Add_1_output_0",
+      "/m/up_blocks.1/attentions.1/transformer_blocks.0/Add_output_0"
+     ]
+    },
+    {
+     "path": "unet_12.onnx",
+     "bytes": 43787866,
+     "sha256": "4b37300e57f74f0d47657563683dce43c6d7cdfb94f7afd215f85f88930c0baf",
+     "inputs": [
+      "/m/up_blocks.1/attentions.1/transformer_blocks.0/Add_output_0",
+      "/m/up_blocks.1/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2",
+      "/m/up_blocks.1/resnets.1/Add_1_output_0",
+      "/m/down_blocks.1/downsamplers.0/conv/Conv_output_0",
+      "/m/up_blocks.1/resnets.2/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/up_blocks.1/resnets.2/conv_shortcut/Conv_output_0",
+      "/m/up_blocks.1/resnets.2/Add_output_0"
+     ]
+    },
+    {
+     "path": "unet_13.onnx",
+     "bytes": 43013981,
+     "sha256": "b01e73fc96162e88b0b4350b6081634a9198f7e4026188c1cb8c102ff6d54257",
+     "inputs": [
+      "/m/up_blocks.1/resnets.2/Add_output_0",
+      "/m/up_blocks.1/resnets.2/conv_shortcut/Conv_output_0",
+      "/m/up_blocks.1/attentions.2/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2"
+     ],
+     "outputs": [
+      "/m/up_blocks.1/resnets.2/Add_1_output_0",
+      "/m/up_blocks.1/attentions.2/transformer_blocks.0/Add_2_output_0"
+     ]
+    },
+    {
+     "path": "unet_14.onnx",
+     "bytes": 43145958,
+     "sha256": "d369828c674add6fe55da0e00756cb244b36676ef6d779c68885778083a31aa1",
+     "inputs": [
+      "/m/up_blocks.1/attentions.2/transformer_blocks.0/Add_2_output_0",
+      "/m/up_blocks.1/resnets.2/Add_1_output_0",
+      "/m/down_blocks.1/attentions.1/Add_output_0",
+      "/m/up_blocks.2/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.2/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2",
+      "/m/down_blocks.1/attentions.0/Add_output_0",
+      "/m/up_blocks.2/resnets.1/Unsqueeze_1_output_0"
+     ],
+     "outputs": [
+      "/m/up_blocks.2/resnets.1/Add_1_output_0",
+      "/m/up_blocks.2/attentions.1/Reshape_output_0",
+      "/m/up_blocks.2/attentions.1/transformer_blocks.0/norm1/LayerNormalization_output_0",
+      "/m/up_blocks.2/attentions.1/transformer_blocks.0/attn1/Mul_1_output_0"
+     ]
+    },
+    {
+     "path": "unet_15.onnx",
+     "bytes": 42731329,
+     "sha256": "ab3c037622b5d984d719f202a594dc1e3648941fc97eacf66cb6fa4176182e81",
+     "inputs": [
+      "/m/up_blocks.2/attentions.1/transformer_blocks.0/norm1/LayerNormalization_output_0",
+      "/m/up_blocks.2/attentions.1/transformer_blocks.0/attn1/Mul_1_output_0",
+      "/m/up_blocks.2/attentions.1/Reshape_output_0",
+      "/m/up_blocks.2/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "graph_input_cast_2",
+      "/m/up_blocks.2/resnets.1/Add_1_output_0",
+      "/m/down_blocks.0/downsamplers.0/conv/Conv_output_0",
+      "/m/up_blocks.2/resnets.2/Unsqueeze_1_output_0",
+      "/m/up_blocks.2/attentions.2/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.0/attentions.1/Add_output_0",
+      "/m/up_blocks.3/resnets.0/Unsqueeze_1_output_0",
+      "/m/up_blocks.3/attentions.0/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/down_blocks.0/attentions.0/Add_output_0",
+      "/m/up_blocks.3/resnets.1/Unsqueeze_1_output_0",
+      "/m/up_blocks.3/attentions.1/transformer_blocks.0/attn2/Mul_1_output_0",
+      "/m/conv_in/Conv_output_0",
+      "/m/up_blocks.3/resnets.2/Unsqueeze_1_output_0",
+      "/m/up_blocks.3/attentions.2/transformer_blocks.0/attn2/Mul_1_output_0"
+     ],
+     "outputs": [
+      "out_sample"
+     ]
+    }
+   ],
+   "taesd_decoder": [
+    {
+     "path": "taesd_decoder.onnx",
+     "bytes": 4913514,
+     "sha256": "b347b7c229a088fdf528cc814d2ea218388338d397a88e7df05e1e7d34e7cddc",
+     "inputs": [],
+     "outputs": []
+    }
+   ],
+   "taesd_encoder": [
+    {
+     "path": "taesd_encoder.onnx",
+     "bytes": 4910762,
+     "sha256": "70880f760f5e5c360d6db4c131a9b562991d9d70be4f0e72b07127fd825a8c15",
+     "inputs": [],
+     "outputs": []
+    }
+   ]
+  },
+  "bytes": 891872926
+ }
 }
